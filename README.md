@@ -1,6 +1,6 @@
 # SheFit — Fitness App Design 💪
 
-> UI/UX design case study · Figma · Mobile fitness app for women · 23 screens
+> UI/UX design case study · Android Studio · Mobile fitness app for women · 23 screens
 
 A complete mobile app design for **SheFit**, a women's fitness app that builds a
 personalized workout plan through an onboarding quiz, then delivers workouts,
